@@ -1,0 +1,221 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Kumar Tuition</title>
+</head>
+<body>
+
+    <header>
+        <div class="logo-container">
+            <img src="img/tutlogo.jpeg" alt="Kumar Tuition Logo">
+
+            <div>
+                <h2>Kumar Tuition</h2>
+                <p>Learn. Practice. Excel.</p>
+            </div>
+        </div>
+
+
+        <button class="menu-toggle" id="menuToggle"
+        aria-label="Toggle navigation"
+        aria-expanded="false">
+    ☰
+</button>
+
+
+
+        <nav class="nav-container">
+            <a href="#home">Home</a>
+            <a href="#classes">Classes</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+            <a href="#enroll" class="enroll-btn">Enroll Now</a>
+        </nav>
+        <button id="themeToggle">🌙</button>
+    </header>
+    
+    <main>
+        <section class="hero-section" id="home">
+            
+                <div class="hero-content">
+                    <h1>Build a Strong<br>Foundation for a<br>
+                    <span class="highlight">Bright Future</span>
+                    </h1>
+                    <p>Personalized tuition for School Students in Mathematics, Physics, and Chemistry.</p>
+                    <a href="#join" class="join-btn" id="joinBtn">Join Now → </a>
+                    <a href="#demo" class="demo-btn">Watch Demo▶️</a>
+                </div>
+                <div class="hero-image">
+                    <img src="img/mainimg.jpeg" alt="Hero Image">
+                </div>
+            
+        </section>
+    
+    <div class="contents">
+        <div class="content-section">
+            <img src="img/capic.png" alt="Cap Icon">
+            <div>
+            <h2>Expert Guidance</h2>
+            <p>from Experienced Tutors</p>
+            </div>    
+        </div>
+        <div class="content-section">
+            <img src="img/barig.png" alt="Bar Icon">
+            <div>
+            <h2>Concept Focused</h2>
+            <p>Learning Approach</p>
+            </div>    
+        </div>
+        <div class="content-section">
+            <img src="img/pepig.png" alt="people Icon">
+            <div>
+            <h2>Small Batches</h2>
+            <p>for better attention</p>
+            </div>    
+        </div>
+        <div class="content-section">
+            <img src="img/cupig.png" alt="cup Icon">
+            <div>
+            <h2>Regular Testes &</h2>
+            <p>performance Analysis</p>
+            </div>    
+        </div>        
+    </div>
+    <section class="courses" id="classes">
+
+    <div class="courses-content">
+
+        <div class="course-title">
+            <h1>Our Courses</h1>
+            <p>Comprehensive coverage for academic excellence.</p>
+        </div>
+
+        <div class="course-cards">
+
+            <div class="course-card reveal">
+                <img src="img/math.png" alt="Mathematics">
+                <h3>Mathematics</h3>
+                <p>From basics to advanced concepts</p>
+                <a href="#learnmore" class="learn-more" data-course="mathematics">Learn More →</a>
+                <p class="course-details"></p>
+                
+            </div>
+
+            <div class="course-card reveal">
+                <img src="img/phy.png" alt="Physics">
+                <h3>Physics</h3>
+                <p>Understand. Apply. Excel.</p>
+                <a href="#learnmore" class="learn-more" data-course="physics">Learn More →</a>
+                <p class="course-details"></p>
+                
+            </div>
+
+            <div class="course-card reveal">
+                <img src="img/chm.png" alt="Chemistry">
+                <h3>Chemistry</h3>
+                <p>Score high with concept clarity.</p>
+                <a href="#learnmore" class="learn-more" data-course="chemistry">Learn More →</a>
+                <p class="course-details"></p>
+                
+            </div>
+
+            <div class="course-card reveal">
+                <img src="img/cs.png" alt="Computer Science">
+                <h3>Computer Science</h3>
+                <p>Build skills for a tech-driven future.</p>
+                <a href="#learnmore" class="learn-more" data-course="computer">Learn More →</a>
+                <p class="course-details"></p>
+                
+            </div>
+
+        </div>
+    </div>
+
+    <div class="contact-card reveal" id="contact">
+        <h2>Contact Us</h2>
+        <p>Have any questions?</p>
+        <p>We'd love to hear from you!</p>
+
+        <p>☎ +91 6382887961</p>
+        <p>✉ kumarrtuition@email.com</p>
+        <p>📍 Your Address</p>
+
+        <a href="https://wa.me/916382887961?text=Hello%20Kumar%20Tuition%2C%20I%20have%20an%20enquiry."
+   class="message-btn"
+   target="_blank">
+    Send a Message →
+</a>
+       
+    </div>
+
+</section>
+        
+    </main>
+    <section class="enquiry-section" id="enroll">
+
+    <h2>Join Kumar Tuition</h2>
+    <p>Fill in your details. We'll contact you soon!</p>
+
+    <form id="enquiryForm">
+
+        <input
+            type="text"
+            id="studentName"
+            placeholder="Enter your name"
+            required
+        >
+
+        <select id="studentClass" required>
+            <option value="">Select your class</option>
+            <option value="6th">6th Standard</option>
+            <option value="7th">7th Standard</option>
+            <option value="8th">8th Standard</option>
+            <option value="9th">9th Standard</option>
+            <option value="10th">10th Standard</option>
+            <option value="11th">11th Standard</option>
+            <option value="12th">12th Standard</option>
+        </select>
+
+        <input
+            type="tel"
+            id="studentPhone"
+            placeholder="Enter your phone number"
+            required
+        >
+
+        <button type="submit">Submit Enquiry</button>
+
+    </form>
+
+    <p id="formMessage"></p>
+
+</section>
+<footer>
+    <div class="footer">
+        <div class="logo-container">
+        <img src="img/tutlogo.jpeg" alt="Kumar Tuition Logo">
+
+            <div>
+                <h2>Kumar Tuition</h2>
+                <p>Learn. Practice. Excel.</p>
+            </div>
+    </div>
+    <div class="quotes">
+        Together,Towards a Successful Tomorrow✨
+    </div>
+    <div class="social-media">
+        <a href="#youtube"><img src="img/ut.png" alt="YouTube"></a>
+        <a href="#instagram"><img src="img/inst.png" alt="Instagram"></a>
+        <a href="#linkedin"><img src="img/in.png" alt="LinkedIn"></a>
+    </div>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
